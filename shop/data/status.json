@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-28T01:20:02.908Z",
+  "collectedAt": "2026-11-28T23:37:05.033Z",
   "sample": false,
   "shops": [
     {
@@ -67,7 +67,7 @@
     {
       "id": "jaycar",
       "ok": false,
-      "error": "sitemap: HTTP 403 from https://www.jaycar.co.nz/3d-printers-supplies/c/10"
+      "error": "sitemap: HTTP 403 from https://www.jaycar.co.nz/sitemap/products/25.xml"
     },
     {
       "id": "jbhifi",
