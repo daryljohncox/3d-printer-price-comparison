@@ -1,12 +1,12 @@
 {
-  "collectedAt": "2026-11-29T23:53:07.470Z",
+  "collectedAt": "2026-12-01T08:23:50.198Z",
   "sample": false,
   "shops": [
     {
       "id": "kiwifil",
       "ok": true,
       "platform": "shopify",
-      "listings": 255
+      "listings": 250
     },
     {
       "id": "formtech",
@@ -22,8 +22,9 @@
     },
     {
       "id": "makershop",
-      "ok": false,
-      "error": "shopify: HTTP 403 from https://makershop.co.nz/products.json?limit=250&page=1; woocommerce: HTTP 429 from https://makershop.co.nz/wp-json/wc/store/v1/products?per_page=100&page=1"
+      "ok": true,
+      "platform": "woocommerce",
+      "listings": 166
     },
     {
       "id": "marvle3d",
@@ -40,7 +41,7 @@
       "id": "mindkits",
       "ok": true,
       "platform": "sitemap",
-      "listings": 1071
+      "listings": 1070
     },
     {
       "id": "3dmax",
