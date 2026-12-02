@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-01T08:23:50.198Z",
+  "collectedAt": "2026-12-02T15:08:50.313Z",
   "sample": false,
   "shops": [
     {
@@ -41,7 +41,7 @@
       "id": "mindkits",
       "ok": true,
       "platform": "sitemap",
-      "listings": 1070
+      "listings": 1071
     },
     {
       "id": "3dmax",
