@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-03T19:30:17.067Z",
+  "collectedAt": "2026-12-05T00:29:34.420Z",
   "sample": false,
   "shops": [
     {
@@ -23,7 +23,7 @@
     {
       "id": "makershop",
       "ok": false,
-      "error": "shopify: HTTP 403 from https://makershop.co.nz/products.json?limit=250&page=1; woocommerce: HTTP 403 from https://makershop.co.nz/wp-json/wc/store/v1/products?per_page=100&page=2"
+      "error": "shopify: HTTP 403 from https://makershop.co.nz/products.json?limit=250&page=1; woocommerce: HTTP 429 from https://makershop.co.nz/wp-json/wc/store/v1/products?per_page=100&page=1"
     },
     {
       "id": "marvle3d",
@@ -56,7 +56,7 @@
     {
       "id": "3dea",
       "ok": false,
-      "error": "woocommerce: fetch failed"
+      "error": "woocommerce: HTTP 403 from https://www.3dea.co.nz/shop/wp-json/wc/store/v1/products?per_page=100&page=1"
     },
     {
       "id": "pbtech",
@@ -66,7 +66,7 @@
     {
       "id": "jaycar",
       "ok": false,
-      "error": "sitemap: HTTP 403 from https://www.jaycar.co.nz/sitemap/products/25.xml"
+      "error": "sitemap: HTTP 403 from https://www.jaycar.co.nz/3d-printers-supplies/c/10"
     },
     {
       "id": "jbhifi",
