@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-05T23:49:31.160Z",
+  "collectedAt": "2026-12-06T23:55:38.044Z",
   "sample": false,
   "shops": [
     {
@@ -18,7 +18,7 @@
       "id": "bits4bots",
       "ok": true,
       "platform": "shopify",
-      "listings": 1277
+      "listings": 1268
     },
     {
       "id": "makershop",
@@ -67,13 +67,13 @@
     {
       "id": "jaycar",
       "ok": false,
-      "error": "sitemap: HTTP 403 from https://www.jaycar.co.nz/sitemap/products/25.xml"
+      "error": "sitemap: HTTP 403 from https://www.jaycar.co.nz/3d-printers-supplies/c/10"
     },
     {
       "id": "jbhifi",
       "ok": true,
       "platform": "sitemap",
-      "listings": 13
+      "listings": 12
     },
     {
       "id": "bambulab",
