@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-14T07:48:24.980Z",
+  "collectedAt": "2026-12-15T14:03:11.750Z",
   "sample": false,
   "shops": [
     {
@@ -73,7 +73,7 @@
       "id": "jbhifi",
       "ok": true,
       "platform": "sitemap",
-      "listings": 13
+      "listings": 20
     },
     {
       "id": "bambulab",
