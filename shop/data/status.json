@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-17T00:18:20.701Z",
+  "collectedAt": "2026-12-17T21:47:08.709Z",
   "sample": false,
   "shops": [
     {
@@ -22,8 +22,9 @@
     },
     {
       "id": "makershop",
-      "ok": false,
-      "error": "shopify: HTTP 403 from https://makershop.co.nz/products.json?limit=250&page=1; woocommerce: HTTP 403 from https://makershop.co.nz/wp-json/wc/store/v1/products?per_page=100&page=2"
+      "ok": true,
+      "platform": "woocommerce",
+      "listings": 166
     },
     {
       "id": "marvle3d",
@@ -40,13 +41,13 @@
       "id": "mindkits",
       "ok": true,
       "platform": "sitemap",
-      "listings": 1072
+      "listings": 1074
     },
     {
       "id": "3dmax",
       "ok": true,
       "platform": "sitemap",
-      "listings": 517
+      "listings": 516
     },
     {
       "id": "wondershop",
