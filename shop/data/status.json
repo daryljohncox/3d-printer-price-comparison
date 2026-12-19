@@ -1,12 +1,12 @@
 {
-  "collectedAt": "2026-12-18T21:47:59.302Z",
+  "collectedAt": "2026-12-19T20:51:15.696Z",
   "sample": false,
   "shops": [
     {
       "id": "kiwifil",
       "ok": true,
       "platform": "shopify",
-      "listings": 252
+      "listings": 254
     },
     {
       "id": "formtech",
@@ -66,7 +66,7 @@
     {
       "id": "jaycar",
       "ok": false,
-      "error": "sitemap: HTTP 403 from https://www.jaycar.co.nz/3d-printers-supplies/c/10"
+      "error": "sitemap: HTTP 403 from https://www.jaycar.co.nz/sitemap/products/26.xml"
     },
     {
       "id": "jbhifi",
