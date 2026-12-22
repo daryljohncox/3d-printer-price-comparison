@@ -1,12 +1,12 @@
 {
-  "collectedAt": "2026-12-22T00:15:14.545Z",
+  "collectedAt": "2026-12-22T22:37:39.520Z",
   "sample": false,
   "shops": [
     {
       "id": "kiwifil",
       "ok": true,
       "platform": "shopify",
-      "listings": 257
+      "listings": 254
     },
     {
       "id": "formtech",
@@ -57,7 +57,7 @@
     {
       "id": "3dea",
       "ok": false,
-      "error": "woocommerce: HTTP 403 from https://www.3dea.co.nz/shop/wp-json/wc/store/v1/products?per_page=100&page=1"
+      "error": "woocommerce: fetch failed"
     },
     {
       "id": "pbtech",
