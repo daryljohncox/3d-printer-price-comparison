@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-24T22:38:52.284Z",
+  "collectedAt": "2026-12-25T22:35:12.907Z",
   "sample": false,
   "shops": [
     {
@@ -22,9 +22,8 @@
     },
     {
       "id": "makershop",
-      "ok": true,
-      "platform": "woocommerce",
-      "listings": 166
+      "ok": false,
+      "error": "shopify: HTTP 403 from https://makershop.co.nz/products.json?limit=250&page=1; woocommerce: HTTP 429 from https://makershop.co.nz/wp-json/wc/store/v1/products?per_page=100&page=1"
     },
     {
       "id": "marvle3d",
