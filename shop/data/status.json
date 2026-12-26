@@ -1,12 +1,12 @@
 {
-  "collectedAt": "2026-12-25T22:35:12.907Z",
+  "collectedAt": "2026-12-26T21:29:58.197Z",
   "sample": false,
   "shops": [
     {
       "id": "kiwifil",
       "ok": true,
       "platform": "shopify",
-      "listings": 254
+      "listings": 250
     },
     {
       "id": "formtech",
@@ -61,7 +61,7 @@
     {
       "id": "pbtech",
       "ok": false,
-      "error": "sitemap: HTTP 403 from https://www.pbtech.co.nz/sitemap.xml"
+      "error": "sitemap: HTTP 403 from https://www.pbtech.com/sitemap.xml"
     },
     {
       "id": "jaycar",
