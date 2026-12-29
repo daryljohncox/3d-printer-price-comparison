@@ -1,12 +1,12 @@
 {
-  "collectedAt": "2026-12-27T22:05:53.641Z",
+  "collectedAt": "2026-12-29T01:37:51.357Z",
   "sample": false,
   "shops": [
     {
       "id": "kiwifil",
       "ok": true,
       "platform": "shopify",
-      "listings": 250
+      "listings": 251
     },
     {
       "id": "formtech",
@@ -22,8 +22,9 @@
     },
     {
       "id": "makershop",
-      "ok": false,
-      "error": "shopify: HTTP 403 from https://makershop.co.nz/products.json?limit=250&page=1; woocommerce: HTTP 429 from https://makershop.co.nz/wp-json/wc/store/v1/products?per_page=100&page=1"
+      "ok": true,
+      "platform": "woocommerce",
+      "listings": 166
     },
     {
       "id": "marvle3d",
@@ -61,7 +62,7 @@
     {
       "id": "pbtech",
       "ok": false,
-      "error": "sitemap: HTTP 403 from https://www.pbtech.com/sitemap.xml"
+      "error": "sitemap: HTTP 403 from https://www.pbtech.co.nz/sitemap.xml"
     },
     {
       "id": "jaycar",
